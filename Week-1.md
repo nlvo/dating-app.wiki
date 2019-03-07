@@ -1,6 +1,6 @@
 ## Table of contents
-* [Competitor analysis](https://github.com/nlvo/project-tech/wiki/Week-1#competitor-analysis)
-* [Branding research](https://github.com/nlvo/project-tech/wiki/Week-1#research)
+* [Competitor analysis](https://github.com/nlvo/dating-app/wiki/Week-1#competitor-analysis)
+* [Branding research](https://github.com/nlvo/dating-app/wiki/Week-1#research)
 
 ## Competitor analysis
 After going through the list below, I came up with a list of 8 datingsites who either have a unique concept or look reliable/up to date.
