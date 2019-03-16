@@ -14,6 +14,8 @@ Javascript
 * JS Hint
 * ES Lint
 
+[source](https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49)
+
 ## Extensions
 At the moment I'm trying vscode, so far so good. I used to use sublime, so there shortcuts aren't that different, which makes it a bit easier to use.
 
