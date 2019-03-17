@@ -62,13 +62,7 @@ Woodman, M. (2017, 18 april). Digital Dating: Where Do Key Audience Segments Dat
 * Data being stolen/leaked
 
 ## Persona
-Emma Swan, 34 years old designer. Knows her way around a mobile device.
-
-Favorite serie:
-* Once upon a time
-* The beauty and the beast
-* Suits
-* Arrow
+![Persona](https://user-images.githubusercontent.com/8554238/54497100-f7ea6880-48f6-11e9-9dcf-1d9f45ffba5d.jpg)
 
 ## Job stories
 
