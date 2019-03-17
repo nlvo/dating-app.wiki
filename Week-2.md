@@ -1,4 +1,8 @@
 # Week 2
+## Table of contents
+* [Persona](https://github.com/nlvo/dating-app/wiki/Week-2/#persona)
+* [Job Stories](https://github.com/nlvo/dating-app/wiki/Week-2/#job-stories)
+
 ## What is the reason that users choose for online dating?
 _Search terms_
 * Reasons for online dating research
@@ -56,6 +60,15 @@ Woodman, M. (2017, 18 april). Digital Dating: Where Do Key Audience Segments Dat
 * Device getting infected with malware, spyware etc.
 * Meeting someone with bad intentions
 * Data being stolen/leaked
+
+## Persona
+Emma Swan, 34 years old designer. Knows her way around a mobile device.
+
+Favorite serie:
+* Once upon a time
+* The beauty and the beast
+* Suits
+* Arrow
 
 ## Job stories
 
