@@ -28,4 +28,10 @@ At the moment I'm trying vscode, so far so good. I used to use sublime, so there
 * eslint
 * beautify
 
+### Eslint
+Is a linter who will help you to find stylistic errors. This will help to prevent me from having bugs or errors which are created by stylistic errors. It also helps you to be consistent for example using just ES5 or ES6.
+
+### Beautify
+The reason I use beautify is to cleanup my code structure if needed or when I work together with others who aren't consistent or have used different spaces/tabs.
+
 Compared to sublime I didn't need to install as many extensions as I thought, a lot of it existed already in vscode.
