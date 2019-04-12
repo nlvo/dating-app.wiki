@@ -50,7 +50,7 @@ Tijdens het proces van alle verschillende opdrachten in één project stoppen is
 
 Al met al vind ik dit een geslaagd project en hebben wij het uiterste eruit kunnen halen. Op wat kleine tegenslagen na vond ik het gezellig en leuk om met dit groepje samen te werken.
 ### Lien
-Het eind is in zicht en om het goed af te sluiten reflecteer ik nog even op wat wij de laatste paar weken zoal hebben gedaan. Over het project ben ik zeer tevreden, we hebben als een van de kleinere teams toch een applicatie kunnen neerzetten. Daar ben ik zeker trots op.
+Het einde is in zicht en om het goed af te sluiten reflecteer ik nog even op wat wij de laatste paar weken zoal hebben gedaan. Over het project ben ik zeer tevreden, we hebben als een van de kleinere teams toch een applicatie kunnen neerzetten. Daar ben ik zeker trots op.
 
 De eerste week liep voor mijn gevoel van stroefjes en dacht ik gaat dit nog goed komen, maar naar mate we verder waren en elkaar beter leerde kennen ging het steeds beter. En gingen we echt als een speer.
 
