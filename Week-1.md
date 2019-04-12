@@ -85,14 +85,3 @@ A lot of times I’ve found little to no information on their website, just a ni
 Okcupid especially stood out to me because of their unique concept and their style. Also just the perfect amount of information for the user to go through and enough illustrations to explain the concept.
 
 Some of the website actually had some unique points which I’ve mentioned above. But unfortunately their website looked outdated or some even looked the same with another skin (template).
-
----
-## Research
-### Moodboard
-![image](https://user-images.githubusercontent.com/8554238/53302122-342c2b00-385b-11e9-8b8a-1ab3ee599b28.png)
-
-### Styleguide
-![Styleguide](https://user-images.githubusercontent.com/8554238/56025926-7201e780-5d13-11e9-8360-9bb3ba474011.jpg)
-
-Shades
-![color-palette](https://user-images.githubusercontent.com/8554238/56025925-7201e780-5d13-11e9-9cab-4254b2afb22b.png)
