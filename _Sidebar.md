@@ -14,4 +14,3 @@
 	* [Team](https://github.com/nlvo/dating-app/wiki/Week-7-(dutch)#het-team)
 * [Week 8](https://github.com/nlvo/dating-app/wiki/Week-8)
 	* [Match Tag](https://github.com/nlvo/dating-app/wiki/Week-8#match-tag)
-* [Week 9](https://github.com/nlvo/dating-app/wiki/Week-9)
