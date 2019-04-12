@@ -16,6 +16,11 @@ Javascript
 
 [source](https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49)
 
+## Code editor with theme
+<img width="1440" alt="vscode-theme" src="https://user-images.githubusercontent.com/8554238/54475430-8e346680-47f1-11e9-8c22-78e95c227304.png">
+
+This is one of my personal favorite theme, it's called [material theme](https://material-theme.site/). Whenever I try a new editor, this is what I look for. The theme is not to dark or to light, I've been using this in sublime and also in phpstorm. So far so good.
+
 ## Extensions
 At the moment I'm trying vscode, so far so good. I used to use sublime, so there shortcuts aren't that different, which makes it a bit easier to use.
 
