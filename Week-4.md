@@ -37,3 +37,8 @@ The reason I use beautify is to cleanup my code structure if needed or when I wo
 Compared to sublime I didn't need to install as many extensions as I thought, a lot of it existed already in vscode.
 
 ## Ejs VS Pug
+Personally I tried both of them, but with pug you had to be quite carefull with nesting. Which gave me a ton of headache. But even though it looked cleaner, I liked to actually see the html structure/nesting and seeing where everything was closed.
+
+With Ejs it's pretty straightforward it's just like HTML but with Javascript in it. It also lookes a bit like PHP templating engines, which did help a bit. And it's easier to work together with others who haven't worked with ejs before, pug has a bit of a learning curve. Whereas ejs, anyone who knows how to write HTML can easily jump right into it.
+
+So in the end I chose to go with Ejs it's bit easier to use, I could use HTML tags like I usually do. And it has the option to include partials which was all I needed for this project.
